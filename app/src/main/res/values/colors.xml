@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#1A0F0A</color>
+    <color name="box">#2A170D</color>
+    <color name="ink">#FFF3E8</color>
+    <color name="soft">#CDB2A0</color>
+    <color name="flame">#FF6A1A</color>
+    <color name="ember">#FFC23D</color>
+    <color name="on_flame">#1A0A03</color>
+</resources>

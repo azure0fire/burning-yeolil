@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">열일</string>
+    <string name="widget_label">열일 熱一</string>
+    <string name="widget_desc">지금 할 일 하나를 크게</string>
+    <string name="share_label">열일에 넣기</string>
+</resources>
