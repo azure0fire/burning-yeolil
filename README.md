@@ -10,7 +10,7 @@
 
 안드로이드 12 이상 · 무료 · [사이트에서 받기](https://azure0fire.com/apps/yeolil/)
 
-<img src="docs/shot-1.webp" width="240" alt="지금 이거: 빨래 널기"> <img src="docs/shot-2.webp" width="240" alt="빨래 널기를 끝내고 약 먹기로 넘어간 화면"> <img src="docs/shot-3.webp" width="240" alt="할 일을 다 태운 화면">
+<img src="docs/shot-1.webp" width="31%" alt="지금 이거: 빨래 널기"> <img src="docs/shot-2.webp" width="31%" alt="빨래 널기를 끝내고 약 먹기로 넘어간 화면"> <img src="docs/shot-3.webp" width="31%" alt="할 일을 다 태운 화면">
 
 </div>
 
